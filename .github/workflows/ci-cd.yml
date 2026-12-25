@@ -36,6 +36,5 @@ run: docker build -t my-devops-app:latest .
 run: |
 docker run -d -p 5000:5000 --name test-container my-devops-app:latest
 sleep 5 # Ждем 5 секунд, пока контейнер запустится
-curl --fail http://localhost:5000 || exit 1 # Проверяем, что сайт
-отвечает
+curl --fail http://localhost:5000 || exit 1 # Проверяем, что сайт отвечает
 docker stop test-container
